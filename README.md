@@ -1,8 +1,7 @@
 ## Hi, I'm Kusuma karukundi 👋
 
 ## About Me :
-I am a **B.Tech CSE graduate** from **Kakinada Institute of Engineering and Technology**, with a specialization in **Artificial Intelligence and Data Science**.  
-I am passionate about **coding, data analysis and building projects that solve real-world problems**.This README introduces me, my skills, projects.
+I am a **B.Tech CSE graduate** from **Kakinada Institute of Engineering and Technology**, with a specialization in **Artificial Intelligence and Data Science**.I am passionate about **coding, data analysis and building projects that solve real-world problems**.This README introduces me, my skills, projects.
 
 ### 💻 Skills And Interests:
 
