@@ -5,7 +5,7 @@ I am a **B.Tech CSE graduate** from **Kakinada Institute of Engineering and Tech
 
 ### 💻 Skills And Interests:
 
-- **Programming Languages:** Python, Java  
+- **Programming Languages:** Python
 - **Web Technologies:** HTML, CSS, JavaScript, React  
 - **Database Management:** MySQL  
 - **Libraries & Tools:** NumPy, Pandas, Matplotlib, Seaborn 
